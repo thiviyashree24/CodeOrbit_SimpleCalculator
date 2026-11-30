@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF1E8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="20dp">
+        <!-- HISTORY ICON - TOP RIGHT -->
+        <TextView
+            android:id="@+id/btnHistory"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="end"
+            android:text="◷"
+            android:textSize="34sp"
+            android:textColor="#A85F4C"
+            android:gravity="center"
+            android:background="@android:color/transparent"
+            android:elevation="0dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="Calculation History"/>
+        <!-- CALCULATOR TITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Calculator"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#A85F4C"
+            android:fontFamily="sans-serif-rounded"
+            android:letterSpacing="0.04"
+            android:gravity="center"/>
+
+        <!-- DISPLAY -->
+        <TextView
+            android:id="@+id/tvDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:layout_marginTop="25dp"
+            android:background="@drawable/bg_peach_display"
+            android:gravity="center_vertical|end"
+            android:padding="20dp"
+            android:text="0"
+            android:textColor="#75463C"
+            android:textSize="42sp"
+            android:maxLines="1"/>
+
+        <!-- BUTTONS -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:columnCount="4"
+            android:rowCount="5"
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="true">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnAC"
+                android:text="AC"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnDelete"
+                android:text="DEL"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPercent"
+                android:text="%"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnDivide"
+                android:text="÷"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn7"
+                android:text="7"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn8"
+                android:text="8"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn9"
+                android:text="9"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnMultiply"
+                android:text="×"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn4"
+                android:text="4"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn5"
+                android:text="5"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn6"
+                android:text="6"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnMinus"
+                android:text="−"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn1"
+                android:text="1"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn2"
+                android:text="2"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn3"
+                android:text="3"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPlus"
+                android:text="+"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn0"
+                android:text="0"
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnDot"
+                android:text="."
+                style="@style/PeachButton"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnEqual"
+                android:text="="
+                style="@style/PeachButton"
+                android:layout_columnSpan="2"/>
+
+        </GridLayout>
+
+    </LinearLayout>
+
+</FrameLayout>
